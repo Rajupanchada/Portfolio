@@ -1,0 +1,1596 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Personal Portfolio Website</title>
+
+  <!-- CSS Link -->
+  <link rel="stylesheet" href="style.css" />
+  <style>
+  .main-nav {
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 48px 0 32px;
+  position: fixed;          /* Make nav fixed */
+  top: 0;                   /* Stick to top of viewport */
+  left: 0;
+  width: 100%;              /* Full width */
+  z-index: 100;             /* Ensure it stays above other content */
+  box-shadow: 0 2px 12px rgba(30,30,40,0.09); /* Optional: subtle shadow */
+}
+.hero, .about-bg-section {
+  margin-top: 90px;    /* Adjust value to match nav height */
+}
+
+html {
+  scroll-padding-top: 110px; /* This works for anchor navigation in all modern browsers */
+}
+
+section,
+.about-bg-section,
+.skills-chips-category-container,
+.project-cards-container,
+#internships,
+.contact,
+.footer {
+  padding-top: 110px; /* Ensure this matches or exceeds .main-nav height */
+}
+
+section {
+  padding-top: 110px;
+}
+section,
+.about-bg-section,
+.skills-chips-category-container,
+.project-cards-container,
+#internships,
+.contact {
+  padding-top: 110px;
+  padding-bottom: 60px;
+  box-sizing: border-box;
+}
+html {
+  scroll-padding-top: 110px;
+}
+.section-title {
+  font-size: 2.1rem;
+  margin-top: 0;
+  margin-bottom: 10px;  /* Less space below title */
+  color: #222;
+  text-align: center;
+  font-weight: bold;
+  letter-spacing: .02em;
+}
+
+
+
+
+
+    body {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Montserrat', 'Roboto', Arial, sans-serif;
+      background: #f7fafc;
+    }
+
+    .main-nav {
+      background: transparent;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 24px 48px 0 32px;
+    }
+
+    .nav-logo img {
+      height: 65px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 42px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links li a {
+      color: #232323;
+      text-decoration: none;
+      font-size: 1.15em;
+      font-family: inherit;
+      font-weight: 500;
+      transition: color 0.18s;
+    }
+
+    .nav-links li a:hover {
+      color: #fe5477;
+    }
+
+    .nav-cta {
+      padding: 12px 32px;
+      background: #fe5477;
+      border-radius: 38px;
+      color: #fff;
+      font-weight: 700;
+      font-size: 1.12em;
+      letter-spacing: 0.07em;
+      border: none;
+      text-decoration: none;
+      transition: background .17s, transform .17s;
+    }
+
+    .nav-cta:hover {
+      background: #d94260;
+      transform: scale(1.07);
+    }
+
+    .hero {
+      min-height: 83vh;
+      display: flex;
+      align-items: flex-start;
+      justify-content: flex-start;
+      background: #f2f5f8;
+      padding: 0 0 0 5vw;
+    }
+
+    .hero-content {
+      margin-top: 8vw;
+      max-width: 900px;
+    }
+
+    .hero-role {
+      font-family: 'Roboto', Arial, sans-serif;
+      letter-spacing: 0.19em;
+      color: #52a5ff;
+      font-weight: 600;
+      font-size: 1.04em;
+      margin-bottom: 18px;
+    }
+
+    .hero-title {
+      font-size: 4.2rem;
+      font-weight: 900;
+      letter-spacing: .01em;
+      margin-bottom: 12px;
+      color: #232323;
+      line-height: 1.05;
+    }
+
+    .hero-highlight {
+      color: #fe5477;
+    }
+
+    .hero-desc {
+      font-size: 1.25rem;
+      font-family: 'Roboto', Arial, sans-serif;
+      color: #292929;
+      margin-bottom: 34px;
+      max-width: 740px;
+    }
+
+    .hero-btn {
+      display: inline-block;
+      margin-top: 20px;
+      background: #fe5477;
+      color: #fff;
+      font-size: 1.16em;
+      font-weight: 700;
+      border: none;
+      border-radius: 34px;
+      padding: 17px 44px;
+      letter-spacing: .08em;
+      text-decoration: none;
+      box-shadow: 0 2px 18px rgba(255, 86, 117, 0.08);
+      transition: background 0.16s, transform 0.15s;
+    }
+
+    .hero-btn:hover {
+      background: #d94260;
+      transform: scale(1.04);
+    }
+
+    @media (max-width: 900px) {
+      .main-nav {
+        padding: 18px 12px 0 12px;
+      }
+
+      .nav-links {
+        gap: 22px;
+      }
+
+      .nav-logo img {
+        height: 50px;
+      }
+
+      .hero-content {
+        margin-top: 16vw;
+      }
+
+      .hero-title {
+        font-size: 2.6rem;
+      }
+
+      .hero-desc {
+        font-size: 1.1em;
+      }
+    }
+
+    @media (max-width: 650px) {
+
+      .main-nav,
+      .hero-content {
+        padding: 0 4vw;
+      }
+
+      .hero-content {
+        margin-top: 7vw;
+      }
+
+      .hero-title {
+        font-size: 1.7rem;
+      }
+
+      .hero-btn {
+        padding: 12px 25px;
+        font-size: 1em;
+      }
+    }
+
+
+
+    /* About Section */
+    .about-bg-section {
+      min-height: 100vh;
+      width: 100vw;
+      position: relative;
+      background:
+        linear-gradient(120deg, rgba(245, 247, 251, 0.98) 0%, rgba(235, 239, 245, 0.90) 100%),
+        url('https://images.unsplash.com/photo-1465101178521-c1a9136a3a16?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+      padding: 0 0 60px 0;
+    }
+
+    .about-content-wrapper {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 32px 18px 0 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .about-title {
+      font-size: 2.7rem; 
+      font-weight: 800;
+      letter-spacing: .02em;
+      margin-bottom: 9px;
+      color: #20242c;
+      text-align: center;
+      font-family: bebas neue, 'Segoe UI', Arial, sans-serif  ;
+    }
+
+    .about-subtitle {
+      color: #5c668a;
+      font-weight: 500;
+      font-size: 1.18rem;
+      text-align: center;
+      margin-bottom: 46px;
+    }
+
+    .about-main-row {
+      display: flex;
+      gap: 44px;
+      align-items: flex-start;
+      width: 100%;
+      justify-content: center;
+      margin-top: 22px;
+      flex-wrap: wrap;
+    }
+
+    /* Profile image */
+    .about-left {
+      flex: 1.2;
+      min-width: 245px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .about-img {
+      width: 500px;
+      height: 400px;
+      border-radius: 14px;
+      object-fit: cover;
+      box-shadow: 0 2px 18px 0 rgba(90, 120, 150, 0.09);
+    }
+
+    /* Right column */
+    .about-right {
+      flex: 2.2;
+      min-width: 290px;
+      max-width: 590px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+    }
+
+    .about-section-title {
+      font-size: 1.33rem;
+      font-weight: 700;
+      margin-top: 3px;
+      margin-bottom: 13px;
+      color: #2b3143;
+    }
+
+    .about-desc {
+      font-size: 1.07rem;
+      color: #546175;
+      line-height: 1.65;
+      margin-bottom: 18px;
+    }
+
+    /* Stats */
+    .about-stat-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      margin-bottom: 20px;
+    }
+
+    .about-stat-card {
+      background: #fff;
+      border-radius: 13px;
+      padding: 27px 30px 19px 30px;
+      box-shadow: 0 2px 14px 0 rgba(117, 132, 151, 0.09);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-width: 165px;
+      max-width: 220px;
+      flex: 1 1 180px;
+    }
+
+    .stat-icon {
+      font-size: 1.6em;
+      margin-bottom: 13px;
+      border-radius: 50%;
+      padding: 13px 14px;
+      background: #f3f7fe;
+      color: #567bff;
+      margin-top: -13px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .stat-icon.blue {
+      color: #567bff;
+      background: #edf2fe;
+    }
+
+    .stat-icon.green {
+      color: #21ba83;
+      background: #e7fcf3;
+    }
+
+    .stat-title {
+      font-weight: 700;
+      color: #23334c;
+      font-size: 1.16em;
+      margin-bottom: 2px;
+    }
+
+    .stat-caption {
+      color: #9ca8bb;
+      font-size: .98em;
+      font-weight: 400;
+      margin-bottom: 0;
+    }
+
+    /* Chips */
+    .about-skills-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+      margin-top: 18px;
+    }
+
+    .about-skill {
+      font-size:
+        1.04rem;
+    }
+
+    /* Skills Section */
+
+    .skills-chips-category-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  justify-content: center;
+  align-items: stretch;
+  margin-top: 32px;
+}
+
+.skills-chips-category {
+  background: #f5f7fa;
+  border: 2px solid #e8eaf0;      /* Edge border for box effect */
+  border-radius: 18px;
+  box-shadow: 0 6px 24px rgba(42,62,110,0.10); /* Shadow for depth */
+  min-width: 320px;
+  max-width: 340px;
+  min-height: 210px;              /* Minimum height ensures "rectangular" shape */
+  height: 210px;                  /* Fixed height makes squares on desktop */
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;        /* Center chips vertically */
+  text-align: center;
+  margin: 0;
+  transition: box-shadow 0.18s, transform 0.18s;
+}
+
+.skills-chips-category:hover {
+  box-shadow: 0 14px 45px rgba(42,62,110,0.16);
+  transform: translateY(-4px) scale(1.04);
+}
+
+.skills-chips-category h4 {
+  font-size: 1.28rem;
+  margin-bottom: 22px;
+  font-weight: bold;
+  color: #3a4182;
+}
+
+.skills-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  justify-content: center;
+  margin-top: 0;
+}
+
+
+    /* Projects Section */
+
+  #project {
+  padding-top: 90px;       /* Match this to navbar height (~90px) */
+  padding-bottom: 32px;
+  box-sizing: border-box;
+}
+.section-title {
+  margin-bottom: 18px;     /* Removes large gap below title */
+  margin-top: 0;           /* Ensures no extra margin above */
+}
+
+  
+/* .project-cards-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Two cards per row */ /*
+  gap: 30px;                            /* Space between cards */ /*
+  justify-content: center;
+  max-width: 1120px;                    /* Prevents overflow, adjust to match your needs *//*
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.project-card {
+  background: #e3e3e3;
+  border-radius: 18px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  width: 100%;
+  min-width: 0;
+  min-height: 280px;
+  box-sizing: border-box;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  gap: 22px;
+}
+
+
+    .project-image {
+      width: 300px;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 12px;
+    }*/
+        
+  
+
+    .project-cards-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);       /* 2 per row, 2 rows */
+  gap: 20px;                                   /* Even spacing */
+  justify-content: center;
+  align-items: start;
+  max-width: 860px;                            /* Smaller container fits standard screens */
+  margin: 0 auto;
+  padding: 0 8px;
+  box-sizing: border-box;
+}
+
+.project-card {
+  background: #e3e3e3;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  width: 100%;
+  min-height: 140px;                           /* Compact box */
+  padding: 12px 16px;                          /* Less padding */
+  box-sizing: border-box;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.11);
+  gap: 12px;
+}
+
+.project-image {
+  width: 250px;                                  /* Very compact image */
+  height: 200px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+.project-info h3 {
+  font-size: 1.13em;
+  margin-bottom: 7px;
+}
+.project-info p {
+  font-size: 0.98em;
+  margin-bottom: 7px;
+  line-height: 1.25em;
+}
+
+.github-btn {
+  padding: 7px 13px;
+  font-size: 0.95em;
+  border-radius: 5px;
+  margin-top: 5px;
+}
+
+
+    .github-btn:hover {
+      background: #0366d6;
+    }
+
+    /* Other simple styles */
+    .about-content,
+    .internship-content,
+    .contact-content {
+      max-width: 800px;
+      margin: auto;
+      text-align: center;
+    }
+
+    /* Internship Section */
+
+    #internships {
+      position: relative;
+      background: linear-gradient(120deg, #a1c4fd 0%, #c2e9fb 100%);
+      padding: 65px 0 70px 0;
+      overflow: hidden;
+    }
+
+    #internships::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      /* Replace the image URL below with your chosen image */
+      background: url('https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=900&q=60') center/cover no-repeat;
+      opacity: 0.17;
+      /* control overlay image visibility here */
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    /* Keep content above the overlay */
+    #internships>* {
+      position: relative;
+      z-index: 2;
+    }
+
+    .internships-box-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .internship-box {
+      background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+      color: #232323;
+      border-radius: 16px;
+      box-shadow: 0 2px 12px rgba(42, 52, 81, 0.07);
+      padding: 32px 26px 24px 26px;
+      min-width: 260px;
+      max-width: 330px;
+      flex: 1 1 300px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      transition: transform 0.13s, box-shadow 0.13s;
+    }
+
+    .internship-box:nth-child(2) {
+      background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+    }
+
+    .internship-box:nth-child(3) {
+      background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+    }
+
+    .internship-box h3 {
+      margin-bottom: 12px;
+      font-size: 1.13em;
+      color: #32323a;
+      font-weight: 700;
+    }
+
+    .internship-box p {
+      font-size: 1em;
+      color: #333;
+      line-height: 1.4;
+    }
+
+    .internship-box:hover {
+      transform: translateY(-6px) scale(1.03);
+      box-shadow: 0 8px 32px 0 rgba(30, 60, 120, 0.12);
+    }
+
+    @media (max-width: 750px) {
+      .internships-box-container {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .internship-box {
+        width: 90vw;
+        max-width: 96vw;
+      }
+    }
+
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 16px;
+      color: #222;
+      text-align: center;
+      font-weight: bold;
+      letter-spacing: .03em;
+    }
+
+
+
+    /* Contact Section */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f6fafd;
+    }
+
+    .contact-section {
+      position: relative;
+      min-height: 100vh;
+      width: 100%;
+      padding: 0;
+      overflow: hidden;
+    }
+
+    .contact-section::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(120deg, rgba(58, 183, 255, 0.07) 0%, rgba(58, 71, 213, 0.07) 100%),
+        url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80') center/cover no-repeat;
+      z-index: 0;
+      opacity: 1;
+      pointer-events: none;
+    }
+
+    .contact-wrapper {
+      position: relative;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 48px 16px 36px 16px;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .contact-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #18303e;
+      margin-bottom: 10px;
+      text-align: center;
+      letter-spacing: .01em;
+    }
+
+    .contact-subtitle {
+      text-align: center;
+      color: #536179;
+      font-size: 1.1rem;
+      margin-bottom: 34px;
+    }
+
+    .contact-main {
+      display: flex;
+      gap: 42px;
+      width: 100%;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .contact-left {
+      flex: 1.2;
+      min-width: 260px;
+      max-width: 405px;
+    }
+
+    .left-heading {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 9px;
+      color: #232338;
+      margin-top: 0;
+    }
+
+    .left-desc {
+      color: #374157;
+      font-size: 1.06rem;
+      margin-bottom: 20px;
+    }
+
+    .info-card {
+      display: flex;
+      align-items: center;
+      background: #fff;
+      border-radius: 13px;
+      box-shadow: 0 2px 12px 0 rgba(40, 60, 90, .095);
+      padding: 17px 21px;
+      margin-bottom: 17px;
+      gap: 17px;
+      min-width: 0;
+    }
+
+    .info-icon {
+      width: 36px;
+      height: 36px;
+      font-size: 20px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 10px;
+      background: #f3f5fd;
+      flex-shrink: 0;
+    }
+
+    .info-icon.email {
+      color: #4663d2;
+    }
+
+    .info-icon.phone {
+      color: #22a575;
+    }
+
+    .info-icon.location {
+      color: #a066ed;
+      background: #f7f3fd;
+    }
+
+    .info-label {
+      font-size: .97rem;
+      color: #868da4;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .info-link {
+      font-size: 1.08rem;
+      color: #2254d6;
+      text-decoration: none;
+      font-family: inherit;
+    }
+
+    .info-link.green {
+      color: #22a575;
+      font-weight: 500;
+    }
+
+    .info-link.violet {
+      color: #a066ed;
+    }
+
+    .info-link:hover {
+      text-decoration: underline;
+    }
+
+    .social-row {
+      margin-top: 18px;
+    }
+
+    .social-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 6px;
+      background: #23252b;
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3em;
+      margin-right: 9px;
+      transition: background .14s, transform .14s;
+    }
+
+    .social-btn.github {
+      background: #23272f;
+    }
+
+    .social-btn.linkedin {
+      background: #257eea;
+    }
+
+    .social-btn.twitter {
+      background: #1da1f2;
+    }
+
+    .social-btn:hover {
+      opacity: 0.87;
+      background: #2652e3;
+    }
+
+    .contact-form-col {
+      flex: 2;
+      min-width: 0;
+      max-width: 480px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 1px 18px 0 rgba(21, 25, 45, 0.13);
+      padding: 32px 28px 28px 28px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      box-sizing: border-box;
+      overflow: hidden;
+    }
+
+    .form-heading {
+      font-weight: 700;
+      margin-bottom: 15px;
+      color: #20294b;
+      font-size: 1.17rem;
+    }
+
+    .contact-form {
+      width: 100%;
+    }
+
+    .double-fields {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 0;
+      width: 100%;
+      min-width: 0;
+      box-sizing: border-box;
+    }
+
+    .form-group {
+      flex: 1 1 0px;
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 15px;
+      min-width: 0;
+      box-sizing: border-box;
+    }
+
+    .form-group label {
+      font-weight: 500;
+      margin-bottom: 6px;
+      color: #222;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      min-width: 0;
+      box-sizing: border-box;
+      border: 1.3px solid #e9eaf8;
+      background: #f7fafc;
+      padding: 12px 13px;
+      border-radius: 8px;
+      font-size: 1.04rem;
+      margin-bottom: 2px;
+      resize: none;
+      outline: none;
+      transition: border-color 0.17s;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: #4978ea;
+      background: #fff;
+    }
+
+    .form-group textarea {
+      min-height: 78px;
+      max-width: 100%;
+      resize: vertical;
+      font-family: inherit;
+    }
+
+    .form-count {
+      color: #8a90b6;
+      font-size: .95em;
+      text-align: right;
+      padding-right: 4px;
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+
+    .form-btn {
+      background: #2866fa;
+      color: #fff;
+      width: 100%;
+      padding: 14px 0;
+      border: none;
+      border-radius: 7px;
+      font-size: 1.11rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 7px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: background .14s;
+      box-shadow: 0 2px 10px 0 rgba(30, 60, 120, 0.09);
+    }
+
+    .form-btn:hover {
+      background: #1346b8;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 900px) {
+      .contact-main {
+        flex-direction: column;
+        gap: 32px;
+      }
+
+      .contact-wrapper {
+        padding-top: 32px;
+      }
+
+      .contact-form-col {
+        max-width: 100vw;
+        width: 100%;
+      }
+
+      .double-fields {
+        flex-direction: column;
+        gap: 0;
+      }
+    }
+
+    @media (max-width: 550px) {
+      .contact-wrapper {
+        padding: 16px 0 6px 0;
+      }
+
+      .contact-form-col {
+        padding: 13px 2vw 15px 2vw;
+      }
+
+      .contact-main {
+        gap: 20px;
+      }
+    }
+
+
+    @media (max-width: 800px) {
+  .project-cards-container {
+    grid-template-columns: 1fr;
+    max-width: 99vw;
+    gap: 15px;
+    padding: 0 3vw;
+  }
+  .project-card {
+    min-height: 110px;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    gap: 8px;
+  }
+  .project-image {
+    width: 92vw;
+    max-width: 370px;
+    height: 150px;
+  }
+}
+
+/* adjustments for very small screens */
+#project {
+  padding-top: 10px;       /* 90-100px typical fixed nav height */
+  padding-bottom: 38px;
+  box-sizing: border-box;
+}
+.section-title {
+  margin-bottom: 26px;      /* Larger gap below title for balance */
+  margin-top: 0;
+}
+.project-cards-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);  /* Two columns, two rows */
+  gap: 32px;
+  justify-content: center;
+  max-width: 1200px;                     /* Wider for larger cards */
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.project-card {
+  background: #e3e3e3;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  min-width: 0;
+  min-height: 250px;                     /* Taller cards */
+  height: 250px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 32px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.11);
+  gap: 30px;
+}
+@media (max-width: 900px) {
+  .project-cards-container {
+    grid-template-columns: 1fr;
+    max-width: 98vw;
+    gap: 24px;
+    padding: 0 3vw;
+  }
+  .project-card {
+    height: auto;
+    min-height: 180px;
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+  }
+  .project-image-container {
+    width: 100%;
+    max-width: 350px;
+    height: 110px;
+  }
+}
+
+
+/* contact section */
+#contact, .contact-section, .contact-wrapper {
+  padding-top: 40px !important;    /* Tighter gap below navbar */
+  margin-top: 0 !important;
+}
+
+.contact-title {
+  font-size: 2.15rem;
+  margin-top: 0;
+  margin-bottom: 10px;            /* Small gap below title */
+}
+
+.contact-subtitle {
+  font-size: 1.03rem;
+  margin-bottom: 12px;           /* Tight gap below subtitle */
+}
+html {
+  scroll-padding-top: 65px;  /* or navbar height if different */
+}
+
+
+
+
+
+
+    /* Footer Section */
+    .footer {
+      background: #111619;
+      color: #f0f6fa;
+      width: 100%;
+      border-radius: 0 0 8px 8px;
+      padding: 38px 0 18px 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin-top: 38px;
+      overflow: hidden;
+    }
+
+    .footer-main {
+      display: flex;
+      max-width: 1500px;
+      margin: 0 auto;
+      padding: 0 38px;
+      align-items: flex-start;
+      gap: 48px;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .footer-col {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      min-width: 180px;
+    }
+
+    .footer-brand {
+      flex: 2;
+      min-width: 260px;
+      font-size: 1.08em;
+    }
+
+    .footer-logo {
+      font-family: 'Pacifico', cursive, Arial, sans-serif;
+      font-size: 1.7em;
+      color: #fff;
+      margin-bottom: 15px;
+      margin-top: 6px;
+    }
+
+    .footer-desc {
+      color: #fff;
+      font-size: 1em;
+      margin-bottom: 15px;
+    }
+
+    .footer-title {
+      font-size: 1.19em;
+      font-weight: bold;
+      color: #fff;
+      margin-bottom: 8px;
+      margin-top: 6px;
+      letter-spacing: .01em;
+    }
+
+    .footer-col a,
+    .footer-email {
+      color: #b6bcce;
+      font-size: 1em;
+      text-decoration: none;
+      margin-bottom: 3px;
+    }
+
+    .footer-col a:hover {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+    .footer-socials {
+      display: flex;
+      gap: 12px;
+      margin: 7px 0 8px 0;
+    }
+
+    .footer-social-link {
+      color: #111619;
+      background: #fff;
+      border-radius: 20%;
+      padding: 4px 7px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15em;
+      transition: background 0.2s, color 0.15s;
+    }
+
+    .footer-social-link:hover {
+      color: #0099ff;
+      background: #e7f3ff;
+      text-decoration: none;
+    }
+
+    .footer-email {
+      margin-top: 4px;
+      font-weight: bold;
+      color: #fff;
+      font-size: 1em;
+    }
+
+    .footer-copyright {
+      flex: 2;
+      min-width: 320px;
+      align-items: flex-end;
+      justify-content: flex-end;
+      color: #e8faef;
+      font-family: inherit;
+      font-size: 1.1em;
+      letter-spacing: 0.01em;
+      margin-left: auto;
+      margin-top: 18px;
+    }
+
+    /* Responsive */
+    @media (max-width: 1000px) {
+      .footer-main {
+        flex-wrap: wrap;
+        gap: 28px;
+      }
+
+      .footer-col {
+        min-width: 200px;
+      }
+    }
+
+    @media (max-width: 800px) {
+      .footer-main {
+        flex-direction: column;
+        gap: 17px;
+      }
+
+      .footer-col,
+      .footer-brand,
+      .footer-copyright {
+        min-width: 0;
+        align-items: flex-start;
+        justify-content: flex-start;
+      }
+    }
+
+    @media (max-width: 650px) {
+      .footer-main {
+        padding: 0 9px;
+      }
+
+      .footer-logo {
+        font-size: 1.3em;
+      }
+
+      .footer-email,
+      .footer-copyright {
+        font-size: 0.97em;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="main-nav">
+    <div class="nav-logo">
+      <img src="pf.logo.png" alt="Portfolio" />
+    </div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#project">Project</a></li>
+      <li><a href="#internships">Internships</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="nav-cta" href="#">PORTFOLIO</a>
+  </nav>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-role">FULL STACK DEVELOPER</p>
+      <h1 class="hero-title">Hello, I’m <span class="hero-highlight">Raju Babu</span><br><span
+          class="hero-highlight">Panchada</span></h1>
+      <p class="hero-desc">
+        Hi, I’m a fresh graduate passionate about creating digital experiences that combine beautiful design with
+        powerful functionality.<br>
+        Ready to start my journey building solutions that make a difference.
+      </p>
+      <a href="cv.pdf" class="hero-btn">DOWNLOAD CV</a>
+    </div>
+  </section>
+  <!-- About Section -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <section class="about-bg-section" id="about">
+    <div class="about-content-wrapper">
+      <h1 class="about-title">About Me</h1>
+      <div class="about-subtitle">
+        I'm a passionate and motivated fresh graduate with a strong foundation in full-stack development.
+
+      </div>
+      <div class="about-main-row">
+        <!-- Profile Image -->
+        <div class="about-left">
+          <img src="raju.png" alt="Profile" class="about-img">
+        </div>
+        <!-- Main Body -->
+        <div class="about-right">
+          <p class="about-desc">
+            <strong> I recently graduated with a degree in Computer Science and am eager to apply my skills in
+              real-world projects.
+              My expertise includes HTML, CSS, JavaScript, React for frontend development, and Java with Spring Boot for
+              backend development.
+              I'm also familiar with database management using Oracle and MongoDB.
+              Through my academic projects and self-learning, I've gained hands-on experience with modern web
+              technologies.
+              I'm eager to contribute to innovative teams, learn from experienced professionals, and grow my skills
+              while delivering value from day one.
+            </strong>
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Skills Section (with categories and boxes) -->
+  <section id="skills">
+    <div class="section-title">Skills</div>
+    <div class="skills-chips-category-container">
+
+      <div class="skills-chips-category">
+        <h4>Frontend Technologies</h4>
+        <div class="skills-chip-row">
+          <span class="skill-chip frontend">HTML</span>
+          <span class="skill-chip frontend">CSS</span>
+          <span class="skill-chip frontend">JavaScript</span>
+          <span class="skill-chip frontend">React JS</span>
+          <span class="skill-chip frontend">BootStrap</span>
+        </div>
+      </div>
+
+      <div class="skills-chips-category">
+        <h4>Backend Technologies</h4>
+        <div class="skills-chip-row">
+          <span class="skill-chip backend">Java</span>
+          <span class="skill-chip backend">Spring Boot</span>
+          <span class="skill-chip backend">Spring Frameworks</span>
+          <span class="skill-chip backend">Apache Tomcat</span>
+        </div>
+      </div>
+
+      <div class="skills-chips-category">
+        <h4>Database Technologies</h4>
+        <div class="skills-chip-row">
+          <span class="skill-chip database">Oracle Database</span>
+          <span class="skill-chip database">MongoDB</span>
+        </div>
+      </div>
+
+      <div class="skills-chips-category">
+        <h4>Tools & Platforms</h4>
+        <div class="skills-chip-row">
+          <span class="skill-chip tools">Git</span>
+          <span class="skill-chip tools">GitHub</span>
+          <span class="skill-chip tools">VS Code</span>
+          <span class="skill-chip tools">Eclipse IDE</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Project Section with Boxes and GitHub Links -->
+  <section id="project">
+    <div class="section-title">Projects</div>
+    <div class="project-cards-container">
+      <div class="project-card">
+        <img src="sms.png" alt="Ecommerce Application" class="project-image">
+        <div class="project-info">
+          <h3>Student Management System</h3>
+          <p>
+            A Student Management System is a software application designed to efficiently handle student-related data
+            and academic operations within an educational institution.
+          </p>
+          <a href="https://github.com/Rajupanchada/Student-Management_System.git" target="_blank"
+            class="github-btn">View on GitHub</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="portfolio.jpg" alt="My Portfolio" class="project-image">
+        <div class="project-info">
+          <h3>My Portfolio</h3>
+          <p>
+            Personal portfolio website demonstrating expertise in frontend and backend technologies, responsive design,
+            and UI/UX best practices.
+          </p>
+          <a href="YOUR_PORTFOLIO_GITHUB_LINK" target="_blank" class="github-btn">View on GitHub</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="URL Phishing.png" alt="My Portfolio" class="project-image">
+        <div class="project-info">
+          <h3>URL Phishing Attack Detection System</h3>
+          <p>
+            A URL Phishing Attack Detection System is a cybersecurity tool designed to identify and block malicious web
+            links that attempt to deceive users into revealing sensitive information.
+          </p>
+          <a href="https://github.com/Rajupanchada/URL_Phishing_Attack_Detection_System.git" target="_blank"
+            class="github-btn">View on GitHub</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="ECommerce.png" alt="My Portfolio" class="project-image">
+        <div class="project-info">
+          <h3>Ecommece Website</h3>
+          <p>
+            An E-commerce website is an online platform that enables users to browse, select, and purchase products or
+            services digitally. It streamlines the buying and selling process by offering a user-friendly interface.
+          </p>
+          <a href="https://github.com/Rajupanchada/URL_Phishing_Attack_Detection_System.git" target="_blank"
+            class="github-btn">View on GitHub</a>
+        </div>
+      </div>
+      <!-- Add further project cards as needed -->
+    </div>
+  </section>
+
+  <!-- Internship Section -->
+  <section id="internships">
+    <div class="section-title">Internships</div>
+    <div class="internships-box-container">
+      <div class="internship-box">
+        <h3>Full Stack Java – SkillDzire</h3>
+        <p>
+          Developed and maintained web applications using Java, Spring Boot, and React. Collaborated with
+          cross-functional
+          teams to enhance user experience and implement new features.
+        </p>
+      </div>
+      <div class="internship-box">
+        <h3>Artificial Intelligence – Global Educational Technology</h3>
+        <p>
+          Assisted in developing AI-driven solutions for educational platforms, focusing on natural language processing
+          and machine learning algorithms to improve user engagement.
+        </p>
+      </div>
+      <div class="internship-box">
+        <h3>NLP,ChatGPT & Prompt Engineering – EXCELR</h3>
+        <p>
+          Gained hands-on experience with Natural Language Processing (NLP) techniques and prompt engineering to
+          optimize
+          interactions with AI models like ChatGPT for various applications.
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Contact Section -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <section class="contact" id="contact">
+    <div class="contact-wrapper">
+      <h1 class="contact-title">Get In Touch</h1>
+      <p class="contact-subtitle">Ready to start your next project? Let's discuss how I can help bring your ideas to
+        life</p>
+      <div class="contact-main">
+        <!-- Left Side: Info & Socials -->
+        <div class="contact-left">
+          <h2 class="left-heading">Let's Work Together</h2>
+          <p class="left-desc">I'm always interested in new opportunities and exciting projects. Whether you need a
+            full-stack developer for your team or want to discuss a freelance project, I'd love to hear from you.</p>
+
+          <div class="info-card">
+            <span class="info-icon email"><i class="fa-regular fa-envelope"></i></span>
+            <div>
+              <div class="info-label">Email</div>
+              <a href="mailto:rajupanchada868@gmail.com" class="info-link">rajupanchada868@gmail.com</a>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-icon phone"><i class="fa-solid fa-phone"></i></span>
+            <div>
+              <div class="info-label">Phone</div>
+              <a href="tel:+912345678900" class="info-link green">+91 8688286484</a>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-icon location"><i class="fa-solid fa-location-dot"></i></span>
+            <div>
+              <div class="info-label">Location</div>
+              <span class="info-link violet">Visakhapatnam, INDIA</span>
+            </div>
+          </div>
+          <div class="social-row">
+            <a href="https://github.com/Rajupanchada" class="social-btn github"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/panchada-rajubabu/" class="social-btn linkedin"><i
+                class="fab fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/_.wild__fellow._/" class="social-btn twitter"><i
+                class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <!-- Right Side: Form -->
+        <div class="contact-form-col">
+          <form class="contact-form" autocomplete="off">
+            <h3 class="form-heading">Send a Message</h3>
+            <div class="double-fields">
+              <div class="form-group">
+                <label>Name *</label>
+                <input type="text" placeholder="Your full name" required>
+              </div>
+              <div class="form-group">
+                <label>Email *</label>
+                <input type="email" placeholder="your.email@example.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Subject</label>
+              <input type="text" placeholder="What's this about?">
+            </div>
+            <div class="form-group">
+              <label>Message * <span style="font-weight:400;">(Max 500 characters)</span></label>
+              <textarea required maxlength="500"
+                placeholder="Tell me about your project or how I can help you..."></textarea>
+              <div class="form-count"><span id="msgCount">0</span>/500</div>
+            </div>
+            <button type="submit" class="form-btn"><i class="fa-regular fa-paper-plane"></i> Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+    // Live character count for message
+    const textarea = document.querySelector('.contact-form textarea');
+    const counter = document.getElementById('msgCount');
+    if (textarea && counter) {
+      textarea.addEventListener('input', () => {
+        counter.textContent = textarea.value.length;
+      });
+    }
+  </script>
+
+  <!-- Footer Section -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <footer class="footer">
+    <div class="footer-main">
+      <!-- Left: Logo and About -->
+      <div class="footer-col footer-brand">
+        <div class="footer-logo">Portfolio</div>
+        <div class="footer-desc">
+          <strong>Building digital experience that makes a difference.</strong><br>
+          Let's create something amazing together.
+        </div>
+      </div>
+      <!-- Center: Links and Social -->
+      <div class="footer-col">
+        <div class="footer-title">Quick Links</div>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#project">Projects</a>
+        <a href="#internships">Internships</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-title">Connect</div>
+        <div class="footer-socials">
+          <a href="https://github.com/Rajupanchada" class="footer-social-link"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://www.linkedin.com/in/panchada-rajubabu/" class="footer-social-link"><i
+              class="fab fa-github"></i></a>
+          <a href="https://www.instagram.com/_.wild__fellow._/" class="footer-social-link"><i
+              class="fab fa-instagram"></i></a>
+        </div>
+        <div class="footer-email">rajupanchada868@gmail.com</div>
+      </div>
+      <!-- Copyright -->
+      <div class="footer-col footer-copyright">
+        <span><i class="fa-regular fa-copyright"></i>
+          2025 Raju Panchada. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+
+
+
+
+
+</body>
+
+</html>
